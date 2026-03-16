@@ -56,3 +56,12 @@ npm i nodemon --save-dev
 npm run dev
 
 To restore node module and package-locl.json file--> npm i/install
+
+npm i mongose 
+npm install mongodb
+
+for .env
+
+npm i dotenv
+
+
